@@ -945,7 +945,7 @@
       var tz = 'UTC+1';
       try {
         time = new Intl.DateTimeFormat('en-GB', {
-          timeZone: 'Africa/Casablanca', hour: '2-digit', minute: '2-digit', hour12: false
+          timeZone: 'Africa/Casablanca', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
         }).format(now);
         try {
           var parts = new Intl.DateTimeFormat('en-US', {

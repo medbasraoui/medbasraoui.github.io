@@ -1031,6 +1031,11 @@ button { background: none; border: 0; padding: 0; cursor: pointer; }
 .concept-stack { font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-dark-faint); margin-top: 4px; }
 .concept-item p { margin-top: 8px; font-size: 12.2px; line-height: 1.55; color: #96A2B8; }
 .noscript { margin-top: 24px; padding: 18px; border: 1px solid var(--line-dark); border-radius: 14px; color: var(--text-dark-muted); }
+.noscript p { margin: 0; }
+.noscript strong { color: var(--cream); }
+.noscript a { color: var(--mint); text-decoration: underline; text-underline-offset: 3px; }
+.noscript-list { margin: 12px 0; padding-left: 20px; display: grid; gap: 7px; font-size: 14px; line-height: 1.55; }
+.noscript-list li::marker { color: var(--coral); }
 
 /* ==========================================================================
    9. Experience
