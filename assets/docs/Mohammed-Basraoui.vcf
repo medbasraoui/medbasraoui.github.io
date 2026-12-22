@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Basraoui;Mohammed;;;
+FN:Mohammed Basraoui
+TITLE:Full-Stack Developer & IT Systems Engineer
+TEL;TYPE=CELL,VOICE:+212680239370
+EMAIL;TYPE=INTERNET:basraoui.mohammed1997@gmail.com
+URL:https://github.com/medbasraoui
+URL:https://www.linkedin.com/in/mohammed-basraoui-0422b622a
+ADR;TYPE=WORK:;;Oujda;;;Morocco
+NOTE:Full-stack developer, QA & automation, and IT systems engineer based in Oujda, Morocco.
+END:VCARD

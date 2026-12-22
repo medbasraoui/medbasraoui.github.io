@@ -1,0 +1,295 @@
+/* ==========================================================================
+   Mohammed Basraoui — Portfolio
+   rtl.css — Arabic (RTL) layout, typography & mirroring overrides
+   Loaded after styles.css and experience.css. Applies only when
+   <html dir="rtl" lang="ar"> is active, so EN/FR are untouched.
+   ========================================================================== */
+
+/* ---------- 1. Tokens & Arabic typography ---------- */
+html[dir="rtl"] {
+  --font-sans: "Segoe UI", "Noto Sans Arabic", "Dubai", Tahoma, "Manrope", system-ui, -apple-system, sans-serif;
+  --font-serif: "Segoe UI", "Noto Naskh Arabic", "Geeza Pro", Tahoma, "Instrument Serif", Georgia, serif;
+  --font-mono: "Cascadia Mono", Consolas, "Segoe UI", Tahoma, "JetBrains Mono", monospace;
+}
+
+/* Arabic is a connected script: tracking breaks joins, and italics are not
+   part of the script. Keep Latin snippets legible without letter-spacing. */
+html[dir="rtl"] body,
+html[dir="rtl"] body * { letter-spacing: normal !important; }
+
+html[dir="rtl"] body { line-height: 1.7; }
+
+html[dir="rtl"] .hero-title { line-height: 1.22; }
+html[dir="rtl"] .hero-title em {
+  font-family: var(--font-sans); font-weight: 800; font-style: normal;
+  font-size: 1em; line-height: 1.15;
+}
+html[dir="rtl"] .section-title { line-height: 1.3; }
+html[dir="rtl"] .section-title em {
+  font-family: var(--font-sans); font-weight: 800; font-style: normal;
+  font-size: 1em; line-height: 1.15;
+}
+html[dir="rtl"] .project-title { line-height: 1.32; }
+html[dir="rtl"] .more-card h3,
+html[dir="rtl"] .concepts-head h3 { line-height: 1.36; }
+html[dir="rtl"] .exp-top h3 { line-height: 1.38; }
+html[dir="rtl"] .cap-card h3 { line-height: 1.42; }
+html[dir="rtl"] .modal-title { line-height: 1.28; }
+html[dir="rtl"] .tour-title {
+  font-family: var(--font-sans); font-weight: 800; line-height: 1.32;
+}
+html[dir="rtl"] .mobile-nav a {
+  font-family: var(--font-sans); font-weight: 800; line-height: 1.35;
+}
+html[dir="rtl"] .edu-note,
+html[dir="rtl"] .modal-note,
+html[dir="rtl"] .modal-gallery-head > span { font-style: normal; }
+html[dir="rtl"] .brand-text strong { line-height: 1.3; }
+
+/* Arabic headlines need a little more room per line than Latin ch limits. */
+html[dir="rtl"] .section-desc { max-width: 54ch; }
+html[dir="rtl"] .about-intro .section-title,
+html[dir="rtl"] .work .section-head .section-title,
+html[dir="rtl"] .experience .section-head .section-title,
+html[dir="rtl"] .expertise .section-head .section-title,
+html[dir="rtl"] .contact-head .section-title { max-width: 22ch; }
+html[dir="rtl"] .more-card h3 { max-width: 24ch; }
+html[dir="rtl"] .concepts-head h3 { max-width: 34ch; }
+
+/* ---------- 2. Global chrome ---------- */
+html[dir="rtl"] .skip-link { left: auto; right: 12px; }
+html[dir="rtl"] .lang-switch { direction: ltr; }
+html[dir="rtl"] .scroll-progress span { transform-origin: 100% 50%; }
+html[dir="rtl"] .desktop-nav a::after { transform: translate(-50%, 4px) scale(0); }
+html[dir="rtl"] .desktop-nav a.is-active::after { transform: translate(-50%, 0) scale(1); }
+
+/* ---------- 3. Header fit in Arabic ---------- */
+@media (min-width: 1341px) {
+  html[dir="rtl"] .header-inner { gap: 12px; }
+  html[dir="rtl"] .desktop-nav { gap: clamp(12px, 1.25vw, 20px); }
+  html[dir="rtl"] .palette-trigger { padding: 0 8px 0 9px; gap: 6px; }
+  html[dir="rtl"] .header-cv { padding: 9px 12px; }
+}
+@media (min-width: 1181px) and (max-width: 1340px) {
+  html[dir="rtl"] .palette-trigger { padding: 0 11px 0 10px; }
+}
+
+/* ---------- 4. Mobile menu ---------- */
+html[dir="rtl"] .mobile-menu-bg {
+  background:
+    radial-gradient(60% 46% at 0% 0%, rgba(255, 91, 46, 0.22), transparent 70%),
+    radial-gradient(50% 42% at 100% 100%, rgba(143, 227, 192, 0.1), transparent 70%);
+}
+html[dir="rtl"] .mobile-nav a { transition: color 0.25s, padding-right 0.35s var(--ease); }
+html[dir="rtl"] .mobile-nav a .icon { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .mobile-nav a:hover,
+html[dir="rtl"] .mobile-nav a:focus-visible { padding-left: 0; padding-right: 8px; }
+
+/* ---------- 5. Hero ---------- */
+html[dir="rtl"] .orb-coral { right: auto; left: -14vw; }
+html[dir="rtl"] .orb-mint { left: auto; right: -18vw; }
+html[dir="rtl"] .hero-grid {
+  -webkit-mask-image: radial-gradient(ellipse 88% 78% at 38% 34%, #000 20%, transparent 78%);
+  mask-image: radial-gradient(ellipse 88% 78% at 38% 34%, #000 20%, transparent 78%);
+}
+html[dir="rtl"] .status-pill { padding: 7px 11px 7px 13px; }
+html[dir="rtl"] .hero-current .muted { margin-right: 0; margin-left: 5px; }
+html[dir="rtl"] .portrait-stage { padding: 14px 0 22px 8px; }
+html[dir="rtl"] .stage-dots { left: auto; right: 6%; -webkit-mask-image: linear-gradient(225deg, #000, transparent 82%); mask-image: linear-gradient(225deg, #000, transparent 82%); }
+html[dir="rtl"] .shape-ring { left: auto; right: -4%; }
+html[dir="rtl"] .shape-coral { right: auto; left: -2%; transform: rotate(-4.5deg); }
+html[dir="rtl"] .portrait-card { margin-left: 9%; margin-right: auto; transform: rotate(-0.8deg); }
+html[dir="rtl"] .float-mentor {
+  left: auto; right: -2%; transform: rotate(2.2deg);
+  padding: 12px 12px 12px 15px;
+  animation-name: floatyRtl;
+}
+@keyframes floatyRtl {
+  0%, 100% { transform: rotate(2.2deg) translateY(0); }
+  50% { transform: rotate(1.4deg) translateY(-7px); }
+}
+html[dir="rtl"] .float-degree {
+  right: auto; left: -3%; transform: rotate(-1.6deg);
+  padding: 13px 18px 13px 16px;
+}
+html[dir="rtl"] .float-degree::before { left: auto; right: 0; }
+
+/* ---------- 6. Quick facts & marquee ---------- */
+html[dir="rtl"] .qf { padding: 22px 0 22px 24px; }
+html[dir="rtl"] .qf + .qf { padding-left: 0; padding-right: 24px; border-left: 0; border-right: 1px solid var(--line-dark-soft); }
+html[dir="rtl"] .marquee-item { padding-right: 0; padding-left: 26px; }
+html[dir="rtl"] .marquee-track { animation-name: marqueeRtl; }
+@keyframes marqueeRtl { from { transform: translateX(0); } to { transform: translateX(50%); } }
+
+/* ---------- 7. About ---------- */
+html[dir="rtl"] .about::before { right: auto; left: -160px; }
+html[dir="rtl"] .glance-card {
+  background:
+    radial-gradient(90% 60% at 0% 0%, rgba(255, 91, 46, 0.22), transparent 65%),
+    linear-gradient(165deg, #101A2E, #0A1120 72%);
+}
+html[dir="rtl"] .stat { border-left: 0; border-right: 1px solid var(--line-light-soft); }
+html[dir="rtl"] .stat:first-child { padding-left: clamp(16px, 2.4vw, 34px); padding-right: 0; border-left: 0; border-right: 0; }
+
+/* ---------- 8. Work ---------- */
+html[dir="rtl"] .orb-work { right: auto; left: -16vw; }
+html[dir="rtl"] .filter-btn { padding: 9px 17px 9px 15px; }
+html[dir="rtl"] .project-media { text-align: right; }
+html[dir="rtl"] .media-hint { right: auto; left: 16px; }
+html[dir="rtl"] .project-title button { text-align: right; }
+html[dir="rtl"] .case-btn { margin-left: 0; margin-right: auto; }
+
+/* Project artwork is a crafted LTR illustration with Latin labels: keep the
+   mockup itself untouched so no art layout can break. */
+html[dir="rtl"] .project-media-inner,
+html[dir="rtl"] .modal-hero,
+html[dir="rtl"] .campus-collage { direction: ltr; text-align: left; }
+html[dir="rtl"] .project-media-inner .art,
+html[dir="rtl"] .modal-hero .art { direction: ltr; }
+
+/* ---------- 9. Experience & expertise ---------- */
+html[dir="rtl"] .exp-card::before { left: auto; right: 0; }
+html[dir="rtl"] .exp-list li { padding: 11px 25px 11px 0; }
+html[dir="rtl"] .exp-list li::before { left: auto; right: 2px; }
+html[dir="rtl"] .edu-card {
+  background:
+    radial-gradient(80% 55% at 0% 0%, rgba(255, 91, 46, 0.21), transparent 68%),
+    linear-gradient(165deg, #101A2E, #09101E 74%);
+}
+html[dir="rtl"] .expertise::before { left: auto; right: -180px; }
+
+/* ---------- 10. Contact & footer ---------- */
+html[dir="rtl"] .orb-contact { left: auto; right: -18vw; }
+html[dir="rtl"] .contact-form-card {
+  background:
+    radial-gradient(80% 50% at 0% 0%, rgba(255, 91, 46, 0.12), transparent 65%),
+    linear-gradient(160deg, #121C31, #0C1424 78%);
+}
+/* Latin identifiers (email, phone, URLs) keep their own reading order. */
+html[dir="rtl"] #emailLink,
+html[dir="rtl"] .contact-row-main a[href^="tel:"],
+html[dir="rtl"] .contact-row-main a[href*="linkedin.com"],
+html[dir="rtl"] .contact-row-main a[href*="github.com"] {
+  direction: ltr; unicode-bidi: isolate; text-align: right;
+}
+html[dir="rtl"] .local-time strong { direction: ltr; unicode-bidi: isolate; }
+
+/* ---------- 11. Modal, gallery & lightbox ---------- */
+html[dir="rtl"] .modal-close { right: auto; left: 16px; }
+html[dir="rtl"] .modal-copy-link { right: auto; left: 70px; }
+html[dir="rtl"] .modal-highlights li { padding-left: 0; padding-right: 25px; }
+html[dir="rtl"] .modal-highlights li::before { left: auto; right: 0; }
+html[dir="rtl"] .gallery-zoom-badge { right: auto; left: 12px; }
+html[dir="rtl"] .gallery-prev { left: auto; right: 14px; }
+html[dir="rtl"] .gallery-next { right: auto; left: 14px; }
+html[dir="rtl"] .gallery-caption { left: auto; right: 14px; }
+html[dir="rtl"] .lightbox-caption { text-align: right; }
+html[dir="rtl"] .lightbox-close { right: auto; left: clamp(12px, 2vw, 24px); }
+html[dir="rtl"] .lightbox-prev { left: auto; right: 6px; }
+html[dir="rtl"] .lightbox-next { right: auto; left: 6px; }
+
+/* Keep numeric/Latin fragments (70+, 21K, 01 / 08, 0.1 ms) in logical order. */
+html[dir="rtl"] .stat-num { direction: ltr; justify-content: flex-end; }
+html[dir="rtl"] .float-copy strong { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .lightbox-count,
+html[dir="rtl"] .tour-count { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .sc-keys { direction: ltr; }
+
+/* ---------- 12. Utilities ---------- */
+html[dir="rtl"] .to-top { right: auto; left: clamp(16px, 2.4vw, 30px); }
+
+/* Directional icons mirror to point the RTL way. */
+html[dir="rtl"] .mobile-nav a .icon,
+html[dir="rtl"] .case-btn .icon,
+html[dir="rtl"] .more-link .icon,
+html[dir="rtl"] .footer-top .icon,
+html[dir="rtl"] .contact-ext,
+html[dir="rtl"] .modal-links a > .icon:last-child,
+html[dir="rtl"] .gallery-prev .icon,
+html[dir="rtl"] .gallery-next .icon,
+html[dir="rtl"] .lightbox-prev .icon,
+html[dir="rtl"] .lightbox-next .icon,
+html[dir="rtl"] .tour-actions #tourBack .icon,
+html[dir="rtl"] .tour-actions #tourNext .icon,
+html[dir="rtl"] .terminal-send .icon,
+html[dir="rtl"] .btn-block .icon:last-child { transform: scaleX(-1); }
+
+html[dir="rtl"] .case-btn:hover .icon { transform: scaleX(-1) translateX(4px); }
+html[dir="rtl"] .more-link:hover .icon { transform: scaleX(-1) translate(2px, -2px); }
+html[dir="rtl"] .mobile-nav a:hover .icon { transform: scaleX(-1) translate(2px, -2px); }
+html[dir="rtl"] .contact-row:hover .contact-ext { transform: scaleX(-1) translate(2px, -2px); }
+html[dir="rtl"] .terminal-send:hover .icon { transform: scaleX(-1) translateX(2px); }
+html[dir="rtl"] .btn-block:hover .icon:last-child { transform: scaleX(-1) translateX(3px); }
+
+/* ---------- 13. Systems console ---------- */
+html[dir="rtl"] .orb-console-mint { left: auto; right: -210px; }
+html[dir="rtl"] .orb-console-coral { right: auto; left: -240px; }
+html[dir="rtl"] .console-bar { padding: 12px 18px 12px 14px; }
+html[dir="rtl"] .console-win-title { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .console-tabs { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .terminal-log {
+  direction: rtl; text-align: right;
+  background: radial-gradient(100% 85% at 100% 0%, rgba(143, 227, 192, 0.05), transparent 55%);
+}
+html[dir="rtl"] .t-pad { padding-right: 0; padding-left: 10px; }
+html[dir="rtl"] .tp-sign { margin-left: 0; margin-right: 3px; }
+html[dir="rtl"] .terminal-form { padding: 12px 24px 12px 18px; }
+html[dir="rtl"] .terminal-prompt { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .terminal-input { direction: rtl; unicode-bidi: plaintext; }
+html[dir="rtl"] .console-audit { background: radial-gradient(90% 70% at 0% 0%, rgba(255, 91, 46, 0.06), transparent 60%); }
+html[dir="rtl"] .audit-cmd { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .audit-summary .as-ok-label { margin-left: 0; margin-right: 6px; }
+html[dir="rtl"] .audit-ms { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .audit-list { padding: 0 0 0 4px; }
+
+/* ---------- 14. Palette, shortcuts & tour ---------- */
+html[dir="rtl"] .btn-tour { padding: 9px 10px 9px 20px; }
+html[dir="rtl"] .btn-tour-icon .icon { margin-left: 0; margin-right: 2px; }
+html[dir="rtl"] .pal-item { text-align: right; }
+html[dir="rtl"] .tour-count { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .tour-close { margin-left: 0; margin-right: 2px; }
+html[dir="rtl"] .tour-actions #tourNext,
+html[dir="rtl"] .tour-actions #tourEmail { margin-left: 0; margin-right: auto; }
+
+/* ---------- 15. Responsive mirroring ---------- */
+@media (max-width: 900px) {
+  html[dir="rtl"] .qf { padding: 17px 0 17px 18px; }
+  html[dir="rtl"] .qf + .qf { padding-left: 0; padding-right: 18px; border-left: 0; border-right: 1px solid var(--line-dark-soft); }
+  html[dir="rtl"] .qf:nth-child(3) { padding-right: 0; border-right: 0; }
+  html[dir="rtl"] .stat { padding: 0 20px 0 0; border-left: 0; border-right: 1px solid var(--line-light-soft); }
+  html[dir="rtl"] .stat:first-child,
+  html[dir="rtl"] .stat:nth-child(odd) { padding-left: 0; padding-right: 0; border-right: 0; }
+  html[dir="rtl"] .console-tabs { margin-left: 0; margin-right: auto; }
+}
+@media (max-width: 720px) {
+  html[dir="rtl"] .portrait-stage { padding-right: 0; padding-left: 4px; }
+  html[dir="rtl"] .float-mentor { left: auto; right: 0; padding: 10px 10px 10px 12px; }
+  html[dir="rtl"] .float-degree { right: auto; left: -1%; padding: 11px 15px 11px 13px; }
+  html[dir="rtl"] .modal-copy-link { right: auto; left: 64px; }
+  html[dir="rtl"] .modal-close { right: auto; left: 12px; }
+  html[dir="rtl"] .gallery-prev { left: auto; right: 9px; }
+  html[dir="rtl"] .gallery-next { right: auto; left: 9px; }
+  html[dir="rtl"] .lightbox-prev { left: auto; right: 2px; }
+  html[dir="rtl"] .lightbox-next { right: auto; left: 2px; }
+  html[dir="rtl"] .console-tabs { margin-left: 0; margin-right: 0; }
+  html[dir="rtl"] .terminal-log { padding: 16px 14px 12px; }
+  html[dir="rtl"] .terminal-form { padding: 10px 14px 10px 12px; }
+  html[dir="rtl"] .console-bar { padding: 10px 12px; }
+}
+@media (max-width: 600px) {
+  html[dir="rtl"] .qf { padding: 15px 0; }
+  html[dir="rtl"] .qf + .qf { padding-left: 0; padding-right: 0; border-left: 0; border-right: 0; }
+  html[dir="rtl"] .console-tabs { margin-left: 0; margin-right: 0; }
+}
+@media (max-width: 480px) {
+  html[dir="rtl"] .status-pill { padding: 6px 9px 6px 11px; }
+  html[dir="rtl"] .portrait-card { margin-left: 8%; margin-right: auto; }
+  html[dir="rtl"] .stat { padding-left: 0; padding-right: 14px; }
+  html[dir="rtl"] .filter-btn { padding: 8px 14px 8px 12px; }
+  html[dir="rtl"] .case-btn { margin-left: 0; margin-right: 0; }
+  html[dir="rtl"] .btn-tour { padding: 8px 8px 8px 16px; }
+  html[dir="rtl"] .console-bar { padding: 10px 10px 9px; }
+}
+@media (max-width: 380px) {
+  html[dir="rtl"] .float-mentor { left: auto; right: -2%; }
+}
