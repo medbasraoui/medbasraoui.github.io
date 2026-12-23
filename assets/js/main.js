@@ -11,8 +11,16 @@
   var data = window.MB_DATA || {};
   var DICT = window.MB_I18N || { en: {}, fr: {}, ar: {} };
   /* Default to the active language so callers that omit `lang` stay localised. */
-  var t = function (key, lang) { return window.mbT(key, lang || state.lang); };
-  var tf = function (key, vars, lang) { return window.mbTF(key, vars, lang || state.lang); };
+  var t = function (key, lang) {
+    var l = lang || state.lang;
+    var k = getPastKey(key);
+    return window.mbT(k, l);
+  };
+  var tf = function (key, vars, lang) {
+    var l = lang || state.lang;
+    var k = getPastKey(key);
+    return window.mbTF(k, vars, l);
+  };
   var reducedMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
 
   var STORAGE_KEY = 'mb-portfolio-lang';
@@ -63,6 +71,33 @@
     var v = d[key];
     if (v == null) v = DICT.en[key];
     return v;
+  }
+
+  /* ---------- Contract-end auto-switch (Dec 31, 2026) ---------- */
+  var CONTRACT_END = new Date('2026-12-31T23:59:59');
+  function isContractEnded() {
+    return new Date() > CONTRACT_END;
+  }
+
+  function getPastKey(key) {
+    if (!isContractEnded()) return key;
+    // Map present-tense keys to their past-tense variants
+    var pastMap = {
+      'hero.currentPrefix': 'hero.currentPrefix.past',
+      'hero.current': 'hero.current.past',
+      'exp.date': 'exp.date.past',
+      'exp.badge': 'exp.badge.past',
+      'about.glance.currentLabel': 'about.glance.currentLabel.past',
+      'about.glance.currentValue': 'about.glance.currentValue.past',
+      'about.p1': 'about.p1.past',
+      'qf.4.value': 'qf.4.value.past',
+      'exp.desc': 'exp.desc.past',
+      'con.about.now': 'con.about.now.past',
+      'con.experience.current': 'con.experience.current.past',
+      'tour.6.text': 'tour.6.text.past',
+      'tour.10.text': 'tour.10.text.past',
+    };
+    return pastMap[key] || key;
   }
 
   function setMetaName(name, content) {

@@ -46,6 +46,8 @@
       'hero.ctaCv': 'Download CV',
       'hero.currentPrefix': 'Currently',
       'hero.current': 'building academic & administrative platforms at SUPMTI Oujda.',
+      'hero.currentPrefix.past': 'Previously',
+      'hero.current.past': 'built academic & administrative platforms at SUPMTI Oujda.',
       'hero.imgAlt': 'Portrait of Mohammed Basraoui',
       'hero.floatMentor': 'students & trainees mentored',
       'hero.floatDegreeKicker': 'Engineering Degree · 2026',
@@ -65,6 +67,7 @@
       'qf.3.value': 'Arabic · French · English (C2 — EF SET)',
       'qf.4.label': 'Availability',
       'qf.4.value': 'Based in Oujda · Open to roles in Morocco & internationally',
+      'qf.4.value.past': 'Available Jan 2027 · Morocco & international · Remote',
 
       'about.label': '01 — About',
       'about.title': 'Engineer by training. <em>Builder</em> by practice.',
@@ -131,6 +134,15 @@
       'exp.role': 'IT Systems & Web Development Officer',
       'exp.org': 'SUPMTI Oujda · Oujda, Morocco',
       'exp.badge': 'Current role',
+      'exp.badge.past': 'Previous role',
+      'exp.date.past': 'Sept 2024 — Dec 2026',
+      'about.glance.currentLabel.past': 'Previously',
+      'about.glance.currentValue.past': 'IT Systems & Web Development Officer at SUPMTI Oujda',
+      'about.p1.past': 'For two years, I designed, developed and maintained the web platforms that kept SUPMTI Oujda running — from admissions and academic administration to student services, finance, library and internal communication.',
+      'exp.desc.past': 'Two years of hands-on delivery at SUPMTI Oujda, backed by an engineering degree, a strong foundation in electronics and telecommunications, and certifications from Cisco, IBM and Anthropic.',
+      'con.about.now.past': 'then',
+      'con.experience.current.past': 'Previous role',
+      'tour.6.text.past': 'IT Systems & Web Development Officer at SUPMTI Oujda — full-stack builds, API testing, automation and infrastructure, plus 70+ students and trainees mentored.',
       'exp.b1': 'Develop and maintain the institution’s web platforms with Laravel, React.js and MySQL.',
       'exp.b2': 'Design backend services, REST APIs and relational database schemas.',
       'exp.b3': 'Build multi-role interfaces and dashboards with access control and permissions.',
@@ -618,7 +630,9 @@
       'tour.9.text': 'A real terminal and a live QA audit running in your browser. Try “audit” below — or press Ctrl/⌘ K anywhere for quick actions.',
       'tour.10.kicker': 'Next step',
       'tour.10.title': 'Let’s build something that lasts.',
-      'tour.10.text': 'Open to full-stack, backend, QA & automation and IT systems roles — in Morocco, remote or with international teams.'
+      'tour.10.text': 'Open to full-stack, backend, QA & automation and IT systems roles — in Morocco, remote or with international teams.',
+      'tour.10.text.past': 'Available from January 2027 — Morocco, international, remote.',
+      'tour.6.text.past': 'IT Systems & Web Development Officer at SUPMTI Oujda — full-stack builds, API testing, automation and infrastructure, plus 70+ students and trainees mentored.'
     },
 
     fr: {
@@ -660,6 +674,8 @@
       'hero.ctaCv': 'Télécharger le CV',
       'hero.currentPrefix': 'Actuellement',
       'hero.current': 'je construis les plateformes académiques et administratives de SUPMTI Oujda.',
+      'hero.currentPrefix.past': 'Précédemment',
+      'hero.current.past': 'construit les plateformes académiques et administratives de SUPMTI Oujda.',
       'hero.imgAlt': 'Portrait de Mohammed Basraoui',
       'hero.floatMentor': 'étudiants et stagiaires accompagnés',
       'hero.floatDegreeKicker': 'Ingénieur d’État · 2026',
@@ -679,6 +695,7 @@
       'qf.3.value': 'Arabe · Français · Anglais (C2 — EF SET)',
       'qf.4.label': 'Disponibilité',
       'qf.4.value': 'Basé à Oujda · Ouvert aux postes au Maroc et à l’international',
+      'qf.4.value.past': 'Disponible janv. 2027 · Maroc & international · Télétravail',
 
       'about.label': '01 — À propos',
       'about.title': 'Ingénieur de formation. <em>Bâtisseur</em> par pratique.',
@@ -745,6 +762,15 @@
       'exp.role': 'Chargé de systèmes informatiques & développement web',
       'exp.org': 'SUPMTI Oujda · Oujda, Maroc',
       'exp.badge': 'Poste actuel',
+      'exp.badge.past': 'Poste précédent',
+      'exp.date.past': 'Sept. 2024 — Déc 2026',
+      'about.glance.currentLabel.past': 'Précédemment',
+      'about.glance.currentValue.past': 'Chargé de systèmes informatiques & développement web à SUPMTI Oujda',
+      'about.p1.past': 'Pendant deux ans, j’ai conçu, développé et maintenu les plateformes web qui faisaient tourner SUPMTI Oujda — des admissions et de la scolarité aux services étudiants, à la finance, à la bibliothèque et à la communication interne.',
+      'exp.desc.past': 'Deux années de réalisation concrète à SUPMTI Oujda, appuyées par un diplôme d’ingénieur, des bases solides en électronique et télécommunications, et des certifications Cisco, IBM et Anthropic.',
+      'con.about.now.past': 'à l’époque',
+      'con.experience.current.past': 'Poste précédent',
+      'tour.6.text.past': 'Chargé de systèmes informatiques & développement web au SUPMTI Oujda — développement full-stack, tests d’API, automatisation et infrastructure, et 70+ étudiants et stagiaires accompagnés.',
       'exp.b1': 'Développer et maintenir les plateformes web de l’établissement avec Laravel, React.js et MySQL.',
       'exp.b2': 'Concevoir les services backend, les API REST et les schémas de bases de données relationnelles.',
       'exp.b3': 'Créer des interfaces et des tableaux de bord multi-rôles avec contrôle d’accès et permissions.',
@@ -1232,7 +1258,9 @@
       'tour.9.text': 'Un vrai terminal et un audit QA en direct, exécutés dans votre navigateur. Essayez « audit » ci-dessous — ou appuyez sur Ctrl/⌘ K pour les actions rapides.',
       'tour.10.kicker': 'Prochaine étape',
       'tour.10.title': 'Construisons quelque chose qui dure.',
-      'tour.10.text': 'Ouvert aux postes full-stack, backend, QA & automatisation et systèmes IT — au Maroc, en télétravail ou en équipe internationale.'
+      'tour.10.text': 'Ouvert aux postes full-stack, backend, QA & automatisation et systèmes IT — au Maroc, en télétravail ou en équipe internationale.',
+      'tour.10.text.past': 'Disponible dès janvier 2027 — Maroc, international, télétravail.',
+      'tour.6.text.past': 'Chargé de systèmes informatiques & développement web au SUPMTI Oujda — développement full-stack, tests d’API, automatisation et infrastructure, et 70+ étudiants et stagiaires accompagnés.'
     }
   };
 
