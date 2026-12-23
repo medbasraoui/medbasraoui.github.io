@@ -988,10 +988,11 @@
           }).formatToParts(now);
           var tzName = '';
           parts.forEach(function (p) { if (p.type === 'timeZoneName') tzName = p.value; });
-          var m = tzName.match(/GMT([+-])(\d{1,2})(?::(\d{2}))?/i);
+          // Handle both "GMT+1" and "UTC+1" formats
+          var m = tzName.match(/(?:GMT|UTC)([+-])(\d{1,2})(?::(\d{2}))?/i);
           if (m) {
             tz = 'UTC' + m[1] + parseInt(m[2], 10) + (m[3] && m[3] !== '00' ? ':' + m[3] : '');
-          } else if (/^GMT$/i.test(tzName)) {
+          } else if (/^(?:GMT|UTC)$/i.test(tzName)) {
             tz = 'UTC+0';
           }
         } catch (err2) { /* keep default */ }
